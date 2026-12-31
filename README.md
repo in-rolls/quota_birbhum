@@ -2,7 +2,15 @@
 
 [Chattopadhyay and Duflo (2004), Econometrica](https://doi.org/10.1111/j.1468-0262.2004.00539.x) · [Exhibit ledger](reproduction/exhibits.csv) · [Original source](https://dspace.mit.edu/entities/product/a914f8c8-fc81-49fb-9dd1-c1e89fb3f450)
 
-**Did reserving council leadership for women change water facilities and roads in West Bengal?** The reconstructed water difference is +9.25 facilities per village (council-clustered SE 5.04) against +9.09 (4.02) in Table V. Good road condition alone gives +9.62 percentage points against +18. The original aggregation and standard error calculation remain unresolved.
+**What accounts for the higher water count in reserved villages?** The Birbhum survey records facilities built or repaired. Most of the gap comes from repairs to private tube wells and hand pumps. Ownership alone cannot tell us who paid.
+
+| Reserved minus unreserved, per village | Difference |
+|---|---:|
+| Private facilities | +9.62 |
+| Public facilities | −0.37 |
+| Total per village (322 villages) | +9.25 |
+
+[Ownership breakdown and questionnaire checks](findings/f001_water_ownership/README.md). Table V reports +9.09 (SE 4.02). Our independent R calculation gives +9.25 (SE 5.04) allowing villages under one council to share shocks. The aggregation and uncertainty calculation remain unresolved.
 
 **Coverage.** 8 numbered exhibits mapped. Of 6 selected estimate, standard error and sample comparisons, 2 match all three and 4 differ on at least one. No original analysis program in the 19-file West Bengal snapshot. Rajasthan inputs unavailable. This is a local assessment of the available materials. No native run is certified.
 
@@ -27,3 +35,11 @@ Good alone gives +9.62 points. Including moderate gives +17.38. The original rec
 Run `./reproduction/run.sh` with curl and shasum. It retrieves four files from the [pinned study copy](https://github.com/in-rolls/quota_spending/tree/8f869d5ebf912b89e56335734f69582228b14313/data/c_d_rep) if missing, checks each hash, and rebuilds the estimates. To work offline, put those files in `data/derived/birbhum/` first. The [19-file manifest](upstream/birbhum/manifest.csv) also records questionnaires and documentation. The later Beaman comparison remains in the review.
 
 Use the [recorded environment](reproduction/environment/versions.txt) and run commands from the repository root. [Coverage and tolerances](reproduction/README.md) · [Earlier review](https://github.com/in-rolls/quota_spending_review/tree/8317c790dac1be69b4662f7d05229618585f4b0d). The tag `upstream_v1` identifies the archive or intake manifest.
+
+Install R with testthat, fixest, dplyr, digest and haven. After the baseline above succeeds, run every finding from the repository root. The loop stops at the first failed check.
+
+```sh
+for script in findings/*/check.R; do
+  Rscript --vanilla "$script" || exit 1
+done
+```
