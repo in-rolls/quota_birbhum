@@ -18,7 +18,7 @@
 
 ### Open question
 
-[Road condition threshold](https://github.com/in-rolls/quota_birbhum/issues/8) · [PR 9](https://github.com/in-rolls/quota_birbhum/pull/9) · [Files](https://github.com/in-rolls/quota_birbhum/tree/f004_road_condition/findings/f004_road_condition)
+[Road condition threshold](https://github.com/in-rolls/quota_birbhum/issues/8) · [PR 9](https://github.com/in-rolls/quota_birbhum/pull/9) · [Files](findings/f004_road_condition/README.md)
 
 Good alone gives +9.62 points. Including moderate gives +17.38. The original recode remains unknown.
 
