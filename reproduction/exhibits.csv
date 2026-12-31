@@ -1,0 +1,29 @@
+target_id,paper_location,claim_or_series,method,release,source_script,command,output_path,sample,units,published,observed,tolerance,status,evidence,notes
+table_i,Table I,Full exhibit,as_deposited,birbhum,,,,,,,,,blocked,,No original analysis program in the 19-file West Bengal snapshot. Rajasthan inputs unavailable.
+table_i,Table I,Full exhibit,independent,birbhum,,,,,,,,,not_attempted,,
+table_ii,Table II,Full exhibit,as_deposited,birbhum,,,,,,,,,blocked,,No original analysis program in the 19-file West Bengal snapshot. Rajasthan inputs unavailable.
+table_ii,Table II,Full exhibit,independent,birbhum,,,,,,,,,not_attempted,,
+table_iii,Table III,Full exhibit,as_deposited,birbhum,,,,,,,,,blocked,,No original analysis program in the 19-file West Bengal snapshot. Rajasthan inputs unavailable.
+table_iii,Table III,Full exhibit,independent,birbhum,,,,,,,,,not_attempted,,
+table_iv,Table IV,Full exhibit,as_deposited,birbhum,,,,,,,,,blocked,,No original analysis program in the 19-file West Bengal snapshot. Rajasthan inputs unavailable.
+table_iv,Table IV,Full exhibit,independent,birbhum,,,,,,,,,not_attempted,,
+table_v_1,Table V,Irrigation / reconstruction,as_deposited,birbhum,,,,322,facilities per village,-0.38 (1.26),,,blocked,,No original analysis program in the 19-file West Bengal snapshot. Rajasthan inputs unavailable.
+table_v_1,Table V,Irrigation / reconstruction,independent,birbhum,reproduction/models.R,./reproduction/run.sh,reproduction/results/birbhum.csv,322,facilities per village,-0.38 (1.26),-0.3693319487712 (1.06725815225759),"2 decimals for estimate, 2 for SE, exact N",differs,reproduction/results/birbhum.csv#L2,Printed N 322. Selected coefficient only.
+table_v_2,Table V,Wells and hand pumps / reconstruction,as_deposited,birbhum,,,,322,facilities per village,9.09 (4.02),,,blocked,,No original analysis program in the 19-file West Bengal snapshot. Rajasthan inputs unavailable.
+table_v_2,Table V,Wells and hand pumps / reconstruction,independent,birbhum,reproduction/models.R,./reproduction/run.sh,reproduction/results/birbhum.csv,322,facilities per village,9.09 (4.02),9.2524229837314 (5.04360178256981),"2 decimals for estimate, 2 for SE, exact N",differs,reproduction/results/birbhum.csv#L3,Printed N 322. Selected coefficient only.
+table_v_3,Table V,Road good / reconstruction,as_deposited,birbhum,,,,322,probability,0.18 (0.06),,,blocked,,No original analysis program in the 19-file West Bengal snapshot. Rajasthan inputs unavailable.
+table_v_3,Table V,Road good / reconstruction,independent,birbhum,reproduction/models.R,./reproduction/run.sh,reproduction/results/birbhum.csv,322,probability,0.18 (0.06),0.096227068189685 (0.0506745898561622),"2 decimals for estimate, 2 for SE, exact N",differs,reproduction/results/birbhum.csv#L4,Printed N 322. Selected coefficient only.
+table_v_4,Table V,GP new tube well / reconstruction,as_deposited,birbhum,,,,161,probability,0.07 (0.03),,,blocked,,No original analysis program in the 19-file West Bengal snapshot. Rajasthan inputs unavailable.
+table_v_4,Table V,GP new tube well / reconstruction,independent,birbhum,reproduction/models.R,./reproduction/run.sh,reproduction/results/birbhum.csv,161,probability,0.07 (0.03),0.0654205607476637 (0.024054023411882),"2 decimals for estimate, 2 for SE, exact N",differs,reproduction/results/birbhum.csv#L5,Printed N 161. Selected coefficient only.
+table_v_5,Table V,GP metal road / reconstruction,as_deposited,birbhum,,,,161,probability,0.19 (0.08),,,blocked,,No original analysis program in the 19-file West Bengal snapshot. Rajasthan inputs unavailable.
+table_v_5,Table V,GP metal road / reconstruction,independent,birbhum,reproduction/models.R,./reproduction/run.sh,reproduction/results/birbhum.csv,161,probability,0.19 (0.08),0.190031152647975 (0.0807939480612947),"2 decimals for estimate, 2 for SE, exact N",match,reproduction/results/birbhum.csv#L6,Printed N 161. Selected coefficient only.
+table_v_6,Table V,GP education center / reconstruction,as_deposited,birbhum,,,,161,probability,-0.16 (0.07),,,blocked,,No original analysis program in the 19-file West Bengal snapshot. Rajasthan inputs unavailable.
+table_v_6,Table V,GP education center / reconstruction,independent,birbhum,reproduction/models.R,./reproduction/run.sh,reproduction/results/birbhum.csv,161,probability,-0.16 (0.07),-0.155763239875389 (0.0744916650778499),"2 decimals for estimate, 2 for SE, exact N",match,reproduction/results/birbhum.csv#L7,Printed N 161. Selected coefficient only.
+table_v_rest,Table V,Other cells and tests,as_deposited,birbhum,,,,,,,,,blocked,,No original analysis program in the 19-file West Bengal snapshot. Rajasthan inputs unavailable.
+table_v_rest,Table V,Other cells and tests,independent,birbhum,,,,,,,,,not_attempted,,
+table_vi,Table VI,Full exhibit,as_deposited,birbhum,,,,,,,,,blocked,,No original analysis program in the 19-file West Bengal snapshot. Rajasthan inputs unavailable.
+table_vi,Table VI,Full exhibit,independent,birbhum,,,,,,,,,not_attempted,,
+table_vii,Table VII,Full exhibit,as_deposited,birbhum,,,,,,,,,blocked,,No original analysis program in the 19-file West Bengal snapshot. Rajasthan inputs unavailable.
+table_vii,Table VII,Full exhibit,independent,birbhum,,,,,,,,,not_attempted,,
+table_viii,Table VIII,Full exhibit,as_deposited,birbhum,,,,,,,,,blocked,,No original analysis program in the 19-file West Bengal snapshot. Rajasthan inputs unavailable.
+table_viii,Table VIII,Full exhibit,independent,birbhum,,,,,,,,,not_attempted,,
