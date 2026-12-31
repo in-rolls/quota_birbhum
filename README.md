@@ -21,8 +21,9 @@
 | Rank | Finding and evidence | Implication |
 |---|---|---|
 | 1 | [Private and public facilities](https://github.com/in-rolls/quota_birbhum/issues/2) · [PR 3](https://github.com/in-rolls/quota_birbhum/pull/3) · [Files](findings/f001_water_ownership/README.md) | The +9.25 water difference comprises +9.62 private and −0.37 public facilities. Ownership does not identify the payer. |
-| 2 | [Unequal variation across councils](https://github.com/in-rolls/quota_birbhum/issues/4) · [PR 5](https://github.com/in-rolls/quota_birbhum/pull/5) · [Files](findings/f002_water_variance/README.md) | At +9.25 facilities, allowing separate group variances moves p from .023 to .072. The original Moulton computation is unresolved. |
-| 3 | [Large repair counts](https://github.com/in-rolls/quota_birbhum/issues/6) · [PR 7](https://github.com/in-rolls/quota_birbhum/pull/7) · [Files](findings/f003_water_tail/README.md) | Omitting the three highest-count councils in each group reduces +9.25 to +3.84 facilities. The exclusion is outcome-dependent. |
+| 2 | [Timing of requests](https://github.com/in-rolls/quota_birbhum/issues/11) · [PR 12](https://github.com/in-rolls/quota_birbhum/pull/12) · [Files](findings/f005_complaint_timing/README.md) | Six months of requests overlap the end of two years of investment. The topic gaps persist using women’s requests in unreserved councils, but priorities before investment remain unknown. |
+| 3 | [Unequal variation across councils](https://github.com/in-rolls/quota_birbhum/issues/4) · [PR 5](https://github.com/in-rolls/quota_birbhum/pull/5) · [Files](findings/f002_water_variance/README.md) | At +9.25 facilities, allowing separate group variances moves p from .023 to .072. The original Moulton computation is unresolved. |
+| 4 | [Large repair counts](https://github.com/in-rolls/quota_birbhum/issues/6) · [PR 7](https://github.com/in-rolls/quota_birbhum/pull/7) · [Files](findings/f003_water_tail/README.md) | Omitting the three highest-count councils in each group reduces +9.25 to +3.84 facilities. The exclusion is outcome-dependent. |
 
 ### Open question
 
