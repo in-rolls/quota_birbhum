@@ -43,3 +43,7 @@ for script in findings/*/check.R; do
   Rscript --vanilla "$script" || exit 1
 done
 ```
+
+### Test council influence and assignment errors in Birbhum
+
+[The private gap stays positive after every single council deletion. The public gap changes sign.](findings/f005_influence/README.md) · [Issue 13](https://github.com/in-rolls/quota_birbhum/issues/13)
